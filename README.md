@@ -1,37 +1,25 @@
-<div align="center">
+# Hallo, ich bin Merlin 👋
 
-# Merlin Lietz
+Ich betreibe ein kleines Homelab mit Proxmox, entwickle Websites und arbeite gelegentlich an Open-Source-Projekten mit.
 
-**Homelab · Self-hosted Systems · Webentwicklung · Automatisierung**
+## [AceMagic S1 Display](https://github.com/M-Lietz/acemagic-s1-display)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-merlinlietz.com-0969da?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://merlinlietz.com)
+Laufen meine VMs und ist das letzte Backup in Ordnung? Das wollte ich im Vorbeigehen sehen, ohne jedes Mal Proxmox zu öffnen.
 
-</div>
+Dafür habe ich die Display-Software von [Tomasz Jaworski](https://github.com/tjaworski/AceMagic-S1-LED-TFT-Linux) weiterentwickelt. Auf 170 × 320 Pixeln zeigen 13 Ansichten unter anderem die Auslastung des Hosts und den Status der VMs und Container.
 
-## Über mich
+<p align="center">
+  <a href="https://github.com/M-Lietz/acemagic-s1-display"><img src="https://raw.githubusercontent.com/M-Lietz/acemagic-s1-display/main/docs/assets/acemagic-s1-instrument-live.jpg" width="240" alt="AceMagic S1 mit der Proxmox-Anzeige auf dem eingebauten Display"></a>
+</p>
 
-Ich entwickle und betreibe praktische Lösungen rund um selbst gehostete Infrastruktur, moderne Websites und Automatisierung. Dabei sind mir verständliche Systeme, zuverlässiger Betrieb und saubere Dokumentation wichtiger als unnötige Komplexität.
+[Designs im Video](https://github.com/M-Lietz/acemagic-s1-display/releases/download/v0.1.2/acemagic-s1-design-showcase.mp4) · [Installationsanleitung](https://github.com/M-Lietz/acemagic-s1-display/blob/main/docs/INSTALLATION.md)
 
-Die meisten Infrastruktur- und Kundenprojekte sind privat. Ausgewählte Arbeiten und weitere Informationen findest du auf meinem Portfolio.
+## Mein Beitrag zu [Hermes Agent](https://github.com/NousResearch/hermes-agent)
 
-## Schwerpunkte
+Bei manchen geplanten Aufgaben meldete Hermes einen Fehler beim KI-Anbieter, obwohl schon das vorgeschaltete Skript gescheitert war. Ich habe mitgeholfen, die Ursache richtig anzuzeigen und sensible Skriptausgaben aus dem Chat herauszuhalten.
 
-- Homelab-Infrastruktur mit Linux, Docker und Proxmox
-- Moderne, schnelle Websites und selbst gehostete Webdienste
-- Automatisierung von wiederkehrenden Abläufen
-- Betrieb, Sicherheit, Backups und nachvollziehbare Dokumentation
-
-## Werkzeugkasten
-
-![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker)
-![Proxmox](https://img.shields.io/badge/Proxmox-111827?style=flat-square&logo=proxmox)
-![Astro](https://img.shields.io/badge/Astro-111827?style=flat-square&logo=astro)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python)
-![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare)
+[Mein Vorschlag](https://github.com/NousResearch/hermes-agent/pull/156108) · [Übernommene Änderung](https://github.com/NousResearch/hermes-agent/pull/165759)
 
 ## Kontakt
 
-- **Portfolio:** [merlinlietz.com](https://merlinlietz.com)
-- **E-Mail:** [merlinlietz@gmail.com](mailto:merlinlietz@gmail.com)
+[merlinlietz.com](https://merlinlietz.com) · [merlinlietz@gmail.com](mailto:merlinlietz@gmail.com)
